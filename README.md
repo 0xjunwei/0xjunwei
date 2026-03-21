@@ -15,8 +15,6 @@ A cybersecurity enthusiast and software security researcher focused on web appli
 ---
 
 ### 🎖️ Certifications Overview
-`junwei@portfolio:~/certifications$ cat summary.txt`
-
 #### 🛡️ Offensive Security
 - **OSWE** — OffSec Web Expert
 - **OSCP / OSCP+** — OffSec Certified Professional
@@ -34,8 +32,6 @@ A cybersecurity enthusiast and software security researcher focused on web appli
 ---
 
 ### 📫 Connect
-`junwei@portfolio:~/contact$ cat links.txt`
-
 - **Site:** [0xjunwei.com](https://0xjunwei.com)
 - **LinkedIn:** [/in/0xjunwei](https://linkedin.com/in/0xjunwei)
 - **Twitter:** [@0xjunwei](https://twitter.com/0xjunwei)
