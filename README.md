@@ -1,10 +1,5 @@
 # 0xjunwei.com | Lim Jun Wei 👋 
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=0xjunwei&show_icons=true&theme=tokyonight&count_private=true" alt="Stats" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xjunwei&layout=compact&theme=tokyonight" alt="Top Languages" height="160" />
-</p>
-
 ### 💻 `whoami`
 A cybersecurity enthusiast and software security researcher focused on web application exploitation, and smart contract security.
 
