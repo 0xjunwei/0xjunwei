@@ -23,6 +23,7 @@ A cybersecurity enthusiast and software security researcher focused on web appli
 #### 🏛️ GIAC & Governance
 - **GIAC Advisory Board Member**
 - **GCIH** — GIAC Certified Incident Handler
+- **GCFA** - GIAC Certified Forensic Analyst
 
 ---
 
