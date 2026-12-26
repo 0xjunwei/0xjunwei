@@ -31,4 +31,4 @@ A cybersecurity enthusiast and software security researcher focused on web appli
 ### 📫 Connect
 - **Site:** [0xjunwei.com](https://0xjunwei.com)
 - **LinkedIn:** [/in/0xjunwei](https://linkedin.com/in/0xjunwei)
-- **Twitter:** [@0xjunwei](https://twitter.com/0xjunwei)
+- **Twitter:** [@junwei](https://twitter.com/junwei)
