@@ -20,12 +20,12 @@ A cybersecurity enthusiast and software security researcher focused on web appli
 - **BSCP** — Burp Suite Certified Practitioner
 - **CJCA** — HTB Certified Junior Cybersecurity Associate
 
-#### 🏛️ GIAC & Governance
+#### 🏛️ GIAC & Others
 - **GIAC Advisory Board Member**
 - **GCIH** — GIAC Certified Incident Handler
 - **GCFA** - GIAC Certified Forensic Analyst
 - **GXIH** - GIAC Experienced Incident Handler
-
+- **IWE (Gold)** - 13Cubed Investigating Windows Endpoint (Gold)
 ---
 
 ### 📫 Connect
